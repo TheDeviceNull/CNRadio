@@ -52,6 +52,7 @@ from . import hutton_orbital_track_retriever as huttonretriever
 from . import deejay_track_retriever as deejayretriever
 from . import mp3_stream_track_retriever as mp3streamretriever
 from . import azuracast_track_retriever as azuracastretriever
+from . import raxxla_track_retriever as raxxla_retriever
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from typing import Any, Literal, Callable, Optional
@@ -211,6 +212,11 @@ RADIO_STATIONS = {
         "description": "For the blacklight dwellers.\nEverything is Synthetic",
         "type": "AzuraCast"
     },
+    "Radio Raxxla": {
+        "url": "https://live.radioraxxla.com/listen/rr_deep_space/radio.mp3",
+        "description": "Space ambient for long sessions in the black.",
+        "type": "Raxxla"
+    },
     "Enigmatic Station 1": {
         "url": "https://myradio24.org/8226",
         "description": "Ambient and downtempo music for mysterious space journeys.",
@@ -274,6 +280,7 @@ TRACK_RETRIEVERS = {
     "Icy": mp3streamretriever.get_track_info,
     "DeeJay": deejayretriever.get_deejay_track_info,
     "AzuraCast": azuracastretriever.get_azuracast_track_info,
+    "Raxxla": raxxla_retriever.get_raxxla_track_info,
     "standard": lambda url: None  # Standard stations rely on VLC metadata
 }
 # ---------------------------------------------------------------------
@@ -443,7 +450,7 @@ class RadioPlugin(PluginBase):
     @staticmethod
     def is_special_station(station_name: str) -> bool:
         """Check if a station requires special handling."""
-        special_types = {"Soma", "Icy", "DeeJay", "AzuraCast"}
+        special_types = {"Soma", "Icy", "DeeJay", "AzuraCast", "Raxxla"}
         station = RADIO_STATIONS.get(station_name)
         if not station:
             return False
