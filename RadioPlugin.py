@@ -213,8 +213,28 @@ RADIO_STATIONS = {
         "type": "AzuraCast"
     },
     "Radio Raxxla": {
+        "url": "https://live.radioraxxla.com/listen/radio_raxxla/radio128.mp3",
+        "description": "Main Radio Raxxla channel featuring curated sci-fi ambient, synth, and Elite Dangerous vibes.",
+        "type": "Raxxla"
+    },
+    "Raxxla Long Range": {
         "url": "https://live.radioraxxla.com/listen/rr_deep_space/radio.mp3",
         "description": "Space ambient for long sessions in the black.",
+        "type": "Raxxla"
+    },
+    "Raxxla Hangar": {
+        "url": "https://live.radioraxxla.com/listen/rr_hangar/radio.mp3",
+        "description": "Radio Raxxla Hangar channel for station stops, outfitting, and relaxed flights.",
+        "type": "Raxxla"
+    },
+    "Raxxla Night Jazz": {
+        "url": "https://live.radioraxxla.com/listen/rr_night_jazz/radio.mp3",
+        "description": "Dark jazz and noir space atmosphere for smuggling runs and night patrols.",
+        "type": "Raxxla"
+    },
+    "Raxxla Lo-Fi": {
+        "url": "https://live.radioraxxla.com/listen/rr_lofi/radio.mp3",
+        "description": "Chill lo-fi beats for mining, trading, and laid-back supercruise.",
         "type": "Raxxla"
     },
     "Enigmatic Station 1": {
@@ -446,7 +466,6 @@ class RadioPlugin(PluginBase):
     # -----------------------------------------------------------------
     # Station type detection
     # -----------------------------------------------------------------
-    @staticmethod
     @staticmethod
     def is_special_station(station_name: str) -> bool:
         """Check if a station requires special handling."""

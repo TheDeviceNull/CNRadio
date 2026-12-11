@@ -11,7 +11,7 @@ Now featuring **Pydantic validation**, **lazy/active track monitoring**, and a *
 
 Includes a curated list of stations such as:
 - **Elite Dangerous community stations**: Radio Sidewinder, Hutton Orbital Radio
-- **Space ambient**: Radio Raxxla
+- **Space ambient & Radio Raxxla**: Radio Raxxla, Raxxla Long Range, Raxxla Hangar, Raxxla Night Jazz, Raxxla Lo-Fi
 - **SomaFM channels**: Deep Space One, Groove Salad, Space Station, Secret Agent, Defcon, Lush, Synphaera
 - **Italian stations**: Radio Capital, Radio DeeJay, DeeJay Linetti
 - **Gaming/Demoscene stations**: Kohina Radio, CVGM, Nectarine, Ericade
